@@ -112,3 +112,32 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Submission: keep personal documents and recovery scenes out
+/*.docx
+/ProfilerCaptures/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/.vscode/
+*.csproj
+*.slnx
+
+# Large third-party asset-store packs are not uploaded (size). Re-import them from the Unity Asset Store; see README.
+/Assets/MyDreamGameStudio/
+/Assets/MyDreamGameStudio.meta
+/Assets/FlipGameDev/
+/Assets/FlipGameDev.meta
+/Assets/FantasyEnvironments/
+/Assets/FantasyEnvironments.meta
+/Assets/Medieval houses/
+/Assets/Medieval houses.meta
+/Assets/HDRP_Oak_Tree/
+/Assets/HDRP_Oak_Tree.meta
+/Assets/Polytope Studio/
+/Assets/Polytope Studio.meta
+/Assets/Snow Mountain/
+/Assets/Snow Mountain.meta
+/Assets/Hill Rock Mountain Terrain/
+/Assets/Hill Rock Mountain Terrain.meta
+/Assets/Mountain Terrain rocks and tree/
+/Assets/Mountain Terrain rocks and tree.meta
